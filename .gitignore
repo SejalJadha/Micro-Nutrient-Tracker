@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Django
+db.sqlite3
+*.pyc
+*.pyo
+*.pyd
+*.env
+.env
+/staticfiles/
+/media/
+
+# VS Code
+.vscode/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Node (if used)
+node_modules/
+
+# Django migrations (optional)
+*/migrations/

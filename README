@@ -1,0 +1,42 @@
+# 🥗 MicroNutrient Tracker
+
+**MicroNutrient Tracker** is a web-based application designed to help users monitor their daily food intake and stay on top of their calorie and macronutrient goals. Built using Django, Bootstrap, HTML, JavaScript, and SQLite, it offers a clean and responsive interface for logging meals and visualizing nutritional breakdowns.
+
+---
+
+## 🔧 Tech Stack
+
+- **Frontend**: HTML, Bootstrap 4, JavaScript, Chart.js  
+- **Backend**: Django (Python)  
+- **Database**: SQLite  
+
+---
+
+## 📦 Features
+
+- ✅ Add food items from a predefined list  
+- ✅ View detailed nutritional breakdown: Carbs, Protein, Fats, and Calories  
+- ✅ Track total daily intake with a progress bar  
+- ✅ Visualize macronutrient distribution using a pie chart  
+- ✅ Remove items from the daily log  
+- ✅ Responsive design for desktop and mobile  
+
+---
+
+## 📊 UI Overview
+
+- **Header**: “Calorie Tracker” with a Bootstrap navbar  
+- **Calorie Goal**: Progress bar showing current intake vs. goal  
+- **Food Selection**: Dropdown to choose food (e.g., Apple, Brown Rice, Almonds) and add it  
+- **Consumption Table**: Displays food items with their nutritional values  
+- **Macronutrient Breakdown**: Pie chart showing percentage of carbs, protein, and fats  
+
+---
+
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/your-username/micro-nutrient-tracker.git
+cd micro-nutrient-tracker
